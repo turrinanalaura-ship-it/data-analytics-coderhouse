@@ -1,4 +1,4 @@
---MODULO2_UNIDAD1_DISEÑO.SQL--
+--modulo2_unidad1_diseno.sql--
 --CREATE TABLE CLIENTES--
 ID Clientes: 
   --INT: Numerico entero estandar
